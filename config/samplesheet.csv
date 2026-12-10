@@ -1,0 +1,7 @@
+sample_id,condition,replicate,fastq_r1,fastq_r2
+treat_rep1,treatment,1,data/fastq/treat_rep1_R1.fastq.gz,data/fastq/treat_rep1_R2.fastq.gz
+treat_rep2,treatment,2,data/fastq/treat_rep2_R1.fastq.gz,data/fastq/treat_rep2_R2.fastq.gz
+treat_rep3,treatment,3,data/fastq/treat_rep3_R1.fastq.gz,data/fastq/treat_rep3_R2.fastq.gz
+ctrl_rep1,control,1,data/fastq/ctrl_rep1_R1.fastq.gz,data/fastq/ctrl_rep1_R2.fastq.gz
+ctrl_rep2,control,2,data/fastq/ctrl_rep2_R1.fastq.gz,data/fastq/ctrl_rep2_R2.fastq.gz
+ctrl_rep3,control,3,data/fastq/ctrl_rep3_R1.fastq.gz,data/fastq/ctrl_rep3_R2.fastq.gz
